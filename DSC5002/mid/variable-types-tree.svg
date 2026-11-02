@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif">
+  <defs>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="900" fill="#ffffff"/>
+
+  <!-- 连线 -->
+  <g fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M700,110 V150 H390 V195"/>
+    <path d="M700,110 V150 H1010 V195"/>
+    <path d="M390,307 V360 H230 V420"/>
+    <path d="M390,307 V360 H560 V420"/>
+    <path d="M1010,307 V360 H850 V420"/>
+    <path d="M1010,307 V360 H1170 V420"/>
+  </g>
+
+  <!-- 根节点 -->
+  <g filter="url(#soft)">
+    <rect x="580" y="30" width="240" height="80" rx="14" fill="#1e293b"/>
+  </g>
+  <text x="700" y="63" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">变量 Variable</text>
+  <text x="700" y="88" text-anchor="middle" font-size="12.5" fill="#cbd5e1">记录的特征（Variable / Attribute）</text>
+
+  <!-- 分类变量 -->
+  <g filter="url(#soft)">
+    <rect x="265" y="195" width="250" height="112" rx="12" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1.5"/>
+  </g>
+  <text x="390" y="224" text-anchor="middle" font-size="18" font-weight="700" fill="#0e7490">分类变量</text>
+  <text x="390" y="246" text-anchor="middle" font-size="11" fill="#0891b2" letter-spacing="0.6">CATEGORICAL / QUALITATIVE</text>
+  <line x1="300" y1="259" x2="480" y2="259" stroke="#a5f3fc"/>
+  <text x="390" y="281" text-anchor="middle" font-size="13" fill="#334155">取值表示「类别」</text>
+  <text x="390" y="299" text-anchor="middle" font-size="11.5" fill="#64748b">概括：计数、比例</text>
+
+  <!-- 定量变量 -->
+  <g filter="url(#soft)">
+    <rect x="885" y="195" width="250" height="112" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5"/>
+  </g>
+  <text x="1010" y="224" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">定量变量</text>
+  <text x="1010" y="246" text-anchor="middle" font-size="11" fill="#d97706" letter-spacing="0.6">QUANTITATIVE / NUMERICAL</text>
+  <line x1="920" y1="259" x2="1100" y2="259" stroke="#fde68a"/>
+  <text x="1010" y="281" text-anchor="middle" font-size="13" fill="#334155">数值大小与差值有实际意义</text>
+  <text x="1010" y="299" text-anchor="middle" font-size="11.5" fill="#64748b">概括：均值、中位数、SD、IQR</text>
+
+  <!-- 名义 -->
+  <g filter="url(#soft)">
+    <rect x="105" y="420" width="250" height="132" rx="12" fill="#ffffff" stroke="#67e8f9" stroke-width="1.5"/>
+  </g>
+  <text x="230" y="452" text-anchor="middle" font-size="17" font-weight="700" fill="#0e7490">名义变量</text>
+  <text x="230" y="474" text-anchor="middle" font-size="11" fill="#0891b2" letter-spacing="0.5">NOMINAL</text>
+  <line x1="135" y1="488" x2="325" y2="488" stroke="#e2e8f0"/>
+  <text x="230" y="510" text-anchor="middle" font-size="12.5" fill="#334155">类别之间没有自然顺序</text>
+  <text x="230" y="531" text-anchor="middle" font-size="11.5" fill="#64748b">地区、血型、产品类别</text>
+  <text x="230" y="545" text-anchor="middle" font-size="11" fill="#94a3b8">→ 频数表、条形图</text>
+
+  <!-- 顺序 -->
+  <g filter="url(#soft)">
+    <rect x="435" y="420" width="250" height="132" rx="12" fill="#ffffff" stroke="#67e8f9" stroke-width="1.5"/>
+  </g>
+  <text x="560" y="452" text-anchor="middle" font-size="17" font-weight="700" fill="#0e7490">顺序变量</text>
+  <text x="560" y="474" text-anchor="middle" font-size="11" fill="#0891b2" letter-spacing="0.5">ORDINAL</text>
+  <line x1="465" y1="488" x2="655" y2="488" stroke="#e2e8f0"/>
+  <text x="560" y="510" text-anchor="middle" font-size="12.5" fill="#334155">类别有顺序，但间隔未必相等</text>
+  <text x="560" y="531" text-anchor="middle" font-size="11.5" fill="#64748b">健康自评 1–5、低／中／高压力</text>
+  <text x="560" y="545" text-anchor="middle" font-size="11" fill="#94a3b8">→ 有序频数、组内比例</text>
+
+  <!-- 离散 -->
+  <g filter="url(#soft)">
+    <rect x="725" y="420" width="250" height="132" rx="12" fill="#ffffff" stroke="#fcd34d" stroke-width="1.5"/>
+  </g>
+  <text x="850" y="452" text-anchor="middle" font-size="17" font-weight="700" fill="#b45309">离散变量</text>
+  <text x="850" y="474" text-anchor="middle" font-size="11" fill="#d97706" letter-spacing="0.5">DISCRETE</text>
+  <line x1="755" y1="488" x2="945" y2="488" stroke="#e2e8f0"/>
+  <text x="850" y="510" text-anchor="middle" font-size="12.5" fill="#334155">只能取分离的数值，常为整数计数</text>
+  <text x="850" y="531" text-anchor="middle" font-size="11.5" fill="#64748b">年就诊次数、每日乘客数</text>
+  <text x="850" y="545" text-anchor="middle" font-size="11" fill="#94a3b8">→ 计数分布、统计量</text>
+
+  <!-- 连续 -->
+  <g filter="url(#soft)">
+    <rect x="1045" y="420" width="250" height="132" rx="12" fill="#ffffff" stroke="#fcd34d" stroke-width="1.5"/>
+  </g>
+  <text x="1170" y="452" text-anchor="middle" font-size="17" font-weight="700" fill="#b45309">连续变量</text>
+  <text x="1170" y="474" text-anchor="middle" font-size="11" fill="#d97706" letter-spacing="0.5">CONTINUOUS</text>
+  <line x1="1075" y1="488" x2="1265" y2="488" stroke="#e2e8f0"/>
+  <text x="1170" y="510" text-anchor="middle" font-size="12.5" fill="#334155">概念上可在区间内连续取值</text>
+  <text x="1170" y="531" text-anchor="middle" font-size="11.5" fill="#64748b">体温、睡眠时长、血压</text>
+  <text x="1170" y="545" text-anchor="middle" font-size="11" fill="#94a3b8">→ 直方图、密度图、统计量</text>
+
+  <!-- 特殊用途 -->
+  <rect x="225" y="620" width="950" height="232" rx="16" fill="#faf5ff" stroke="#c4b5fd" stroke-width="1.5" stroke-dasharray="7 6"/>
+  <text x="700" y="653" text-anchor="middle" font-size="14" font-weight="700" fill="#6d28d9">另有两个「非测量尺度」类型：不与上面两条分支并列，也不互相包含</text>
+
+  <g filter="url(#soft)">
+    <rect x="265" y="676" width="250" height="140" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5"/>
+  </g>
+  <text x="390" y="708" text-anchor="middle" font-size="17" font-weight="700" fill="#6d28d9">时间变量</text>
+  <text x="390" y="730" text-anchor="middle" font-size="11" fill="#7c3aed" letter-spacing="0.5">TEMPORAL</text>
+  <line x1="295" y1="744" x2="485" y2="744" stroke="#ede9fe"/>
+  <text x="390" y="766" text-anchor="middle" font-size="12" fill="#334155">日期／时刻／时期：访谈日期、年份</text>
+  <text x="390" y="790" text-anchor="middle" font-size="11.5" fill="#64748b">按分析目的归类：算间隔 → 定量；</text>
+  <text x="390" y="807" text-anchor="middle" font-size="11.5" fill="#64748b">按年分组 → 分类／顺序</text>
+
+  <g filter="url(#soft)">
+    <rect x="885" y="676" width="250" height="140" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5"/>
+  </g>
+  <text x="1010" y="708" text-anchor="middle" font-size="17" font-weight="700" fill="#6d28d9">标识符／键</text>
+  <text x="1010" y="730" text-anchor="middle" font-size="11" fill="#7c3aed" letter-spacing="0.5">IDENTIFIER / KEY</text>
+  <line x1="915" y1="744" x2="1105" y2="744" stroke="#ede9fe"/>
+  <text x="1010" y="766" text-anchor="middle" font-size="12" fill="#334155">唯一标识一条记录：student_id</text>
+  <text x="1010" y="790" text-anchor="middle" font-size="11.5" fill="#64748b">本质是「名义变量」的退化情形</text>
+  <text x="1010" y="807" text-anchor="middle" font-size="11.5" fill="#64748b">→ 只用于查找、关联，不算均值</text>
+
+  <!-- 底部提示 -->
+  <text x="700" y="880" text-anchor="middle" font-size="12" fill="#94a3b8">注：分类 ↔ 定量是「测量尺度」的二分；离散 ↔ 连续只是定量变量内部的划分。CSV 里存成数字 ≠ 定量变量。</text>
+</svg>
