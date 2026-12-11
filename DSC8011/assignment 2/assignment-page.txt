@@ -1,0 +1,88 @@
+URL: https://cityu-dg.instructure.com/courses/818/assignments/3986
+Course: Social Foundations of Data Sci (1015) / DSC8011
+Page title: Individual Essay 2 (30% of total): Proposed Repair and Evaluation of a Published Study (Due Friday, 11 December 2026, 23:59 HKT)
+
+=== Page header / status (as shown) ===
+Individual Essay 2 (30% of total): Proposed Repair and Evaluation of a Published Study (Due Friday, 11 December 2026, 23:59 HKT)
+Due: Fri Dec 11, 2026 11:59pm
+Ungraded, 30 Possible Points
+30 Points Possible
+Attempt: Attempt 1
+Status: In Progress
+NEXT UP: Submit Assignment
+Unlimited Attempts Allowed
+Details (section expanded)
+
+No submitted date is shown. The page does not say the assignment has been submitted.
+
+=== Assignment instructions (verbatim) ===
+DSC8011 — Individual Essay 2: Proposed Repair and Evaluation of a Published Study
+
+Submission deadline: Friday, 11 December 2026, at 23:59 (Hong Kong/Dongguan time)
+Submission method: Upload your essay to this Canvas assignment.
+Assessment format: Individual written essay
+
+Develop and justify a repair for a consequential problem in a published study. Explain what you would change, why the change could help, how you would evaluate it, and what different results would allow you to claim.
+
+This assignment is a proposal. You are not required to reanalyse data, extract or collect new data, or implement the repair. Clearly distinguish published findings, proposed procedures and conditional conclusions. Do not invent results or present an untested repair as successful.
+
+Materials to use
+
+Build on the diagnostic concepts from Weeks 1–7 and the repair, evaluation and claim-writing guidance from Weeks 8–11:
+
+Week 9 repair-evaluation guidance: specify the change, its purpose, the evidence needed, and results that would support or weaken it.
+Week 10 testing-repairs materials: choose a suitable comparison and criteria for improvement. Consider uncertainty, trade-offs and weaknesses in the evaluation itself.
+Week 11 Student Workbook, Part A: write bounded claims with guardrails. For this essay, keep conclusions conditional because you have not conducted the repair test. The workbook’s supplied hypothetical results are classroom examples.
+
+What your essay should address
+
+Five criteria for the repair proposal
+
+Criterion	Questions to answer
+Claim	What original claim does your repair address? What revised claim do you propose to examine? Define the relevant outcome, comparison, population, setting or period. Make clear which parts remain unverified.
+Records	What original evidence is available? How was it produced? Give source locations and explain a relevant documented strength. Then describe the selection, measurement, design and analysis your proposed evaluation would require. Distinguish available records from additional information that would be needed.
+Gap	What specific problem does your repair target? Why could the change address it? Consider relevant safeguards or alternative explanations. Explain what would remain unresolved and any new risk or trade-off the repair could introduce. Distinguish a demonstrated problem, a plausible concern and missing reporting.
+Check	How would you evaluate whether the repair improves the relevant evidence? Specify the required evidence, suitable comparison and criteria for improvement. Explain how contrasting possible results would change your judgment, including failure, a trade-off or an uncertain result. State the assumptions, feasibility and remaining limits.
+Conclusion	What does the available evidence support now? What revised claim would be justified if your proposed evaluation produced specified results? State its scope and guardrails: the conditions, limits or actions needed when interpreting or using that claim. Preserve the original study’s justified contribution.
+
+Note on emphasis in the Conclusion cell: the word "if" is bold on the page ("justified if your proposed evaluation...").
+
+You may use these five headings. Another clear structure is acceptable if it addresses the same reasoning.
+
+Expectations
+
+Identify the study and provide its full reference.
+Support your account with specific pages, sections, tables or figures. Cite relevant sources supporting your proposed methods.
+Explain how the repair addresses the diagnosed problem. Naming a method is not enough.
+Choose methods that fit the study. You do not need every method taught in the course.
+Explain what would improve in the evidence. A larger effect or greater statistical significance does not, by itself, demonstrate successful repair.
+Keep conclusions conditional when they depend on work that has not been conducted.
+
+You may use this sentence structure:
+
+If the evaluation showed ___, this would support ___ for ___. It would still not establish ___. Using this claim would require ___.
+
+Use clear, precise language. Before submitting, check that your proposed repair, evaluation and conditional conclusion address the same problem. After uploading, check that Canvas confirms your submission.
+
+Note on emphasis: "This assignment is a proposal." is bold. The clause "what you would change, why the change could help, how you would evaluate it, and what different results would allow you to claim" is bold. The words "same problem" are bold.
+
+=== After the instructions (submission area, as shown) ===
+Choose a submission type
+Submission type: Upload (currently selected)
+Also available: Microsoft Office 365
+Drag a file here, or click to select a file to upload
+Drag a file here, or
+Choose a file to upload
+File permitted: DOC, DOCX, TXT, PDF
+or
+Submit file using Canvas Files
+Button: Submit Assignment (not used; read-only visit)
+
+=== Not on this page ===
+No separate Canvas rubric with marks or points per criterion. The only criteria table has two columns (Criterion | Questions to answer) and five rows: Claim, Records, Gap, Check, Conclusion. The assignment as a whole is 30 points possible.
+No word count.
+No named citation style (the text says to cite relevant sources and give a full reference, but does not name APA or another style).
+No late policy on this assignment page.
+No GenAI / generative-AI policy on this assignment page.
+No links inside the assignment description.
+No submission confirmation and no submitted date. Status shown is Attempt 1, In Progress, NEXT UP: Submit Assignment. Unlimited attempts allowed. Ungraded.
